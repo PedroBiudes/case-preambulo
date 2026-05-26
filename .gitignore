@@ -1,0 +1,12 @@
+node_modules
+vendor
+.env
+.DS_Store
+
+frontend/node_modules
+
+docker-data
+
+dist
+
+*.log
